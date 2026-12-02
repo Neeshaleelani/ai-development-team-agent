@@ -12,8 +12,8 @@ It does **not** run or test the generated code. Review is by reading only.
 
 ## Live Links
 
-- **Frontend:** [https://your-frontend-url.com](https://your-frontend-url.com)
-- **Backend API:** [https://ai-development-team-agent-production-e27ab3af.up.railway.app/]([https://your-backend-url.com](https://ai-development-team-agent-production-e27ab3af.up.railway.app/)) (Swagger docs at `/docs`)
+- **Frontend:** [https://your-frontend-url.com](https://ai-development-team-agent-nine.vercel.app/)
+- **Backend API:** [https://ai-development-team-agent-production-e27ab3af.up.railway.app/](https://ai-development-team-agent-production-e27ab3af.up.railway.app/) (Swagger docs at `/docs`)
 
 ![Alt text description](path/to/image.png)
 ## Why it is built this way
