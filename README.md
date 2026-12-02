@@ -15,7 +15,7 @@ It does **not** run or test the generated code. Review is by reading only.
 - **Frontend:** [https://your-frontend-url.com](https://ai-development-team-agent-nine.vercel.app/)
 - **Backend API:** [https://ai-development-team-agent-production-e27ab3af.up.railway.app/](https://ai-development-team-agent-production-e27ab3af.up.railway.app/) (Swagger docs at `/docs`)
 
-- ![Project Screenshot](images/projectpic.png)
+- ![Project Screenshot](projectpic.png)
 
 ## Why it is built this way
 
