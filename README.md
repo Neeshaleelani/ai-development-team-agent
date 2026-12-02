@@ -10,6 +10,12 @@ You describe a Python program, and a team of AI agents plans it, writes it and r
 
 It does **not** run or test the generated code. Review is by reading only.
 
+## Live Links
+
+- **Frontend:** [https://your-frontend-url.com](https://your-frontend-url.com)
+- **Backend API:** [https://ai-development-team-agent-production-e27ab3af.up.railway.app/]([https://your-backend-url.com](https://ai-development-team-agent-production-e27ab3af.up.railway.app/)) (Swagger docs at `/docs`)
+
+![Alt text description](path/to/image.png)
 ## Why it is built this way
 
 | Choice | Reason |
